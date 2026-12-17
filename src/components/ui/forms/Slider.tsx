@@ -1,6 +1,6 @@
-import RcSlider, {SliderProps, SliderRef} from 'rc-slider'
+import RcSlider, {SliderProps, SliderRef} from '@rc-component/slider'
 import {forwardRef} from 'react'
-import 'rc-slider/assets/index.css'
+import '@rc-component/slider/assets/index.css'
 
 import './Slider.css'
 
